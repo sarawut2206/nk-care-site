@@ -27,6 +27,7 @@
   --color-night-2: oklch(30% 0.07 258);
   --color-on-night: oklch(98% 0.005 250);
   --color-on-night-2: oklch(82% 0.03 255);
+  --color-on-night-faint: oklch(100% 0 0 / 0.16);
 
   --color-good: oklch(55% 0.13 160);
   --color-good-soft: oklch(95% 0.05 160);
