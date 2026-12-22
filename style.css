@@ -84,13 +84,14 @@ h1,h2,h3{font-family:var(--font-display);font-style:normal;font-weight:600;line-
 .vision-lead{margin-top:var(--space-md);max-width:var(--measure);font-size:var(--text-lg);color:var(--color-on-night-2)}
 .vals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-lg);margin-top:var(--space-xl)}
 .val{display:grid;grid-template-rows:auto 1fr;overflow:hidden;border:1px solid var(--color-on-night-faint);border-radius:var(--radius-lg);background:var(--color-night-2)}
-.val img{width:100%;height:auto;aspect-ratio:16 / 9;object-fit:cover}
+.val img{width:100%;height:auto;aspect-ratio:3 / 2;object-fit:cover}
 .val-tx{padding:var(--space-lg)}
 .val-tx b{display:block;font-size:var(--text-2xl);font-weight:700;line-height:1.2;color:var(--val,var(--color-on-night))}
 .val-tx p{margin-top:var(--space-sm);color:var(--color-on-night-2)}
 .val-gold{--val:var(--color-gold)}
 .val-red{--val:var(--color-red-pastel)}
 .val-sky{--val:var(--color-sky)}
+.val-sky img{object-position:75% 50%}
 
 /* ---------- แถบหัวข้อใหญ่ ข้อความ + ภาพบนแผ่นสามเหลี่ยมพาสเทล ---------- */
 :root{--bleed:calc((100vw - min(100vw - 2.5rem, var(--wrap))) / 2)}
