@@ -1,4 +1,4 @@
-/* Hallmark · genre: modern-minimal · macrostructure: Single-screen Hero + Two Paths · theme: custom (ใสสะอาด เป็นทางการ น่าเชื่อถือ) · nav: N1a minimal · footer: Ft1 Mast-headed
+/* Hallmark · genre: modern-minimal · macrostructure: Alternating Feature Bands (hero + two paths) · theme: custom (ใสสะอาด เป็นทางการ น่าเชื่อถือ) · nav: N1a minimal · footer: Ft1 Mast-headed
    pre-emit critique: P5 H5 E4 S4 R5 V4 */
 
 *,*::before,*::after{box-sizing:border-box}
@@ -78,6 +78,25 @@ h1,h2,h3{font-family:var(--font-display);font-style:normal;font-weight:600;line-
 .steps b{display:block;font-size:var(--text-md)}
 .steps p{margin-top:.15rem;color:var(--color-ink-2);font-size:var(--text-sm)}
 
+/* ---------- แถบหัวข้อใหญ่ ข้อความ + อีโมจิบนแผ่นสามเหลี่ยมพาสเทล ---------- */
+:root{--bleed:calc((100vw - min(100vw - 2.5rem, var(--wrap))) / 2)}
+.btn-line{background:var(--color-paper);color:var(--color-ink);border:2px solid var(--color-ink);border-bottom-width:5px}
+.btn-line:hover{background:var(--color-accent-soft)}
+.btn-line i{font-style:normal}
+.band{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.5rem,1rem + 3vw,4rem);align-items:center;margin-bottom:var(--space-xl)}
+.band-tx h2{font-size:var(--text-display-s);font-weight:700;line-height:1.28;text-wrap:balance}
+.band-tx p{margin-top:var(--space-md);max-width:var(--measure);font-size:var(--text-lg);color:var(--color-ink-2)}
+.band-tx .btn{margin-top:var(--space-lg)}
+.band.rev .band-tx{order:2}
+.band-vis{position:relative;display:grid;place-items:center;min-height:clamp(13rem,9rem + 16vw,22rem)}
+.band-vis::before{content:"";position:absolute;top:-1.5rem;bottom:-1.5rem;left:0;right:calc(var(--bleed) * -1);background:var(--wedge,var(--color-navy-pastel));clip-path:polygon(100% 0,100% 100%,0 50%)}
+.band.rev .band-vis::before{left:calc(var(--bleed) * -1);right:0;clip-path:polygon(0 0,0 100%,100% 50%)}
+.emo{position:relative;font-family:var(--font-emoji);font-size:clamp(6rem,3.5rem + 10vw,10.5rem);line-height:1.1;filter:drop-shadow(0 18px 16px var(--shadow-drop))}
+.emo-2{position:absolute;right:14%;bottom:4%;font-size:clamp(3rem,2rem + 4vw,5.5rem);transform:rotate(-9deg)}
+.band.rev .emo-2{right:auto;left:14%;transform:rotate(9deg)}
+.hero-vis{--wedge:var(--color-navy)}
+.hero-vis .hero-logo{position:relative;justify-self:center}
+
 /* ---------- เนื้อหาเกี่ยวกับกลุ่ม ---------- */
 .lead{margin-top:var(--space-md);max-width:var(--measure);font-size:var(--text-lg);color:var(--color-ink-2)}
 .card p b{color:var(--color-ink)}
@@ -155,12 +174,22 @@ h1,h2,h3{font-family:var(--font-display);font-style:normal;font-weight:600;line-
 /* ---------- responsive ---------- */
 @media (max-width: 860px){
   .hero-grid{grid-template-columns:minmax(0,1fr)}
-  .hero-logo{justify-self:start;width:min(100%,9.5rem);padding:.6rem;order:-1;border-radius:var(--radius-md)}
+  .hero-logo{width:min(100%,9.5rem);padding:.6rem;border-radius:var(--radius-md)}
   .paths,.cards,.steps,.steps-4,.rules,.trust,.docs{grid-template-columns:minmax(0,1fr)}
   .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-md)}
   .stat{padding:var(--space-md)}
   .stat b{font-size:var(--text-xl)}
   .nav-l{display:none}
+  .band{grid-template-columns:minmax(0,1fr);margin-bottom:var(--space-lg)}
+  .band.rev .band-tx{order:0}
+  .band-vis{min-height:11rem}
+  .band-vis::before,.band.rev .band-vis::before{left:calc(var(--bleed) * -1);right:calc(var(--bleed) * -1);clip-path:polygon(0 100%,100% 0,100% 100%)}
+  .band.rev .band-vis::before{clip-path:polygon(0 0,0 100%,100% 100%)}
+  .band-tx p{font-size:var(--text-md)}
+  .band-tx .btn{width:100%}
+  .hero-vis{order:-1;min-height:0;justify-self:start}
+  .hero-vis::before{display:none}
+  .hero-vis .hero-logo{justify-self:start}
   .doc-open{grid-template-columns:auto minmax(0,1fr) !important}
   .doc-open .btn{grid-column:1 / -1}
   .f-grid{grid-template-columns:minmax(0,1fr)}
@@ -169,6 +198,7 @@ h1,h2,h3{font-family:var(--font-display);font-style:normal;font-weight:600;line-
 }
 @media (max-width: 420px){
   .wrap{width:min(100% - 2rem, var(--wrap))}
+  :root{--bleed:calc((100vw - min(100vw - 2rem, var(--wrap))) / 2)}
   .path{padding:var(--space-md)}
   .path-tx b{font-size:var(--text-lg)}
 }

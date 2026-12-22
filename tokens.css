@@ -30,12 +30,19 @@
   --color-on-night-2: oklch(82% 0.03 255);
   --color-on-night-faint: oklch(100% 0 0 / 0.16);
 
+  /* พาสเทลตามสามสีของโลโก้ ใช้เป็นแผ่นสามเหลี่ยมหลังอีโมจิ */
+  --color-navy-pastel: oklch(86% 0.06 258);
+  --color-red-pastel: oklch(86% 0.085 22);
+  --color-yellow-pastel: oklch(93% 0.11 92);
+  --shadow-drop: oklch(24% 0.06 258 / 0.22);
+
   --color-good: oklch(55% 0.13 160);
   --color-good-soft: oklch(95% 0.05 160);
 
   /* type */
   --font-display: "IBM Plex Sans Thai", "Noto Sans Thai", "Leelawadee UI", "Tahoma", system-ui, sans-serif;
   --font-body: "IBM Plex Sans Thai", "Noto Sans Thai", "Leelawadee UI", "Tahoma", system-ui, sans-serif;
+  --font-emoji: "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
 
   --text-xs: 0.8125rem;
