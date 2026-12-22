@@ -38,7 +38,7 @@ h1,h2,h3{font-family:var(--font-display);font-style:normal;font-weight:600;line-
 .hero h1{font-size:var(--text-display-s);font-weight:700;line-height:1.28;text-wrap:balance}
 .school{margin-top:var(--space-md);font-size:var(--text-xl);font-weight:600;color:var(--color-accent-ink)}
 .values{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:var(--space-lg)}
-.values span{padding:.3rem 1rem;border:1px solid var(--color-line-2);border-radius:var(--radius-pill);background:var(--color-paper);font-size:var(--text-sm);font-weight:600;color:var(--color-ink-2)}
+.values a{display:inline-block;text-decoration:none;padding:.3rem 1rem;border:1px solid var(--color-line-2);border-radius:var(--radius-pill);background:var(--color-paper);font-size:var(--text-sm);font-weight:600;color:var(--color-ink-2)}
 .hero-logo{justify-self:end;width:min(100%,21rem);padding:1.5rem;background:var(--color-paper);border:1px solid var(--color-line);border-radius:var(--radius-lg);box-shadow:var(--shadow-card)}
 .hero-logo img{width:100%;height:auto}
 
@@ -78,7 +78,21 @@ h1,h2,h3{font-family:var(--font-display);font-style:normal;font-weight:600;line-
 .steps b{display:block;font-size:var(--text-md)}
 .steps p{margin-top:.15rem;color:var(--color-ink-2);font-size:var(--text-sm)}
 
-/* ---------- แถบหัวข้อใหญ่ ข้อความ + อีโมจิบนแผ่นสามเหลี่ยมพาสเทล ---------- */
+/* ---------- หัวใจของกลุ่ม 3 คำ ---------- */
+.vision{padding:clamp(3rem,2rem + 4vw,5.5rem) 0;background:var(--color-night);color:var(--color-on-night)}
+.vision h2{font-size:var(--text-display-s);font-weight:700;line-height:1.28;text-wrap:balance}
+.vision-lead{margin-top:var(--space-md);max-width:var(--measure);font-size:var(--text-lg);color:var(--color-on-night-2)}
+.vals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-lg);margin-top:var(--space-xl)}
+.val{display:grid;grid-template-rows:auto 1fr;overflow:hidden;border:1px solid var(--color-on-night-faint);border-radius:var(--radius-lg);background:var(--color-night-2)}
+.val img{width:100%;height:auto;aspect-ratio:4 / 3;object-fit:cover}
+.val-tx{padding:var(--space-lg)}
+.val-tx b{display:block;font-size:var(--text-display-s);font-weight:700;line-height:1.2;color:var(--val,var(--color-on-night))}
+.val-tx p{margin-top:var(--space-sm);color:var(--color-on-night-2)}
+.val-gold{--val:var(--color-gold)}
+.val-red{--val:var(--color-red-pastel)}
+.val-sky{--val:var(--color-sky)}
+
+/* ---------- แถบหัวข้อใหญ่ ข้อความ + ภาพบนแผ่นสามเหลี่ยมพาสเทล ---------- */
 :root{--bleed:calc((100vw - min(100vw - 2.5rem, var(--wrap))) / 2)}
 .btn-line{background:var(--color-paper);color:var(--color-ink);border:2px solid var(--color-ink);border-bottom-width:5px}
 .btn-line:hover{background:var(--color-accent-soft)}
@@ -92,7 +106,6 @@ h1,h2,h3{font-family:var(--font-display);font-style:normal;font-weight:600;line-
 .band-vis::before{content:"";position:absolute;top:-1.5rem;bottom:-1.5rem;left:0;right:calc(var(--bleed) * -1);background:var(--wedge,var(--color-navy-pastel));clip-path:polygon(100% 0,100% 100%,0 50%)}
 .band.rev .band-vis::before{left:calc(var(--bleed) * -1);right:0;clip-path:polygon(0 0,0 100%,100% 50%)}
 .ill{position:relative;width:auto;height:auto;max-width:86%;max-height:clamp(12rem,8rem + 16vw,21rem);object-fit:contain;filter:drop-shadow(0 18px 16px var(--shadow-drop))}
-.ill-join,.ill-teachers{-webkit-mask-image:linear-gradient(#000 88%,transparent);mask-image:linear-gradient(#000 88%,transparent);filter:none}
 .hero-vis{--wedge:var(--color-navy)}
 .hero-vis .hero-logo{position:relative;justify-self:center}
 
@@ -179,6 +192,7 @@ h1,h2,h3{font-family:var(--font-display);font-style:normal;font-weight:600;line-
   .stat{padding:var(--space-md)}
   .stat b{font-size:var(--text-xl)}
   .nav-l{display:none}
+  .vals{grid-template-columns:minmax(0,1fr)}
   .band{grid-template-columns:minmax(0,1fr);margin-bottom:var(--space-lg)}
   .band.rev .band-tx{order:0}
   .band-vis{min-height:11rem}
