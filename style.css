@@ -73,8 +73,35 @@ h1,h2,h3{font-family:var(--font-display);font-style:normal;font-weight:600;line-
 .n{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--color-accent);color:var(--color-paper);font-weight:700}
 .steps b{display:block;font-size:var(--text-md)}
 .steps p{margin-top:.15rem;color:var(--color-ink-2);font-size:var(--text-sm)}
-.join-act{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-md) var(--space-lg);margin-top:var(--space-xl)}
-.contact{color:var(--color-ink-2);font-size:var(--text-sm)}
+
+/* ---------- ฟอร์มลงทะเบียนสนใจสมัคร ---------- */
+.apply{margin-top:var(--space-xl);padding:var(--space-lg);border:1px solid var(--color-line-2);border-radius:var(--radius-lg);background:var(--color-paper);box-shadow:var(--shadow-card)}
+.apply h3{font-size:var(--text-xl)}
+.apply-sub{margin-top:var(--space-xs);color:var(--color-ink-2);font-size:var(--text-sm)}
+.f-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:var(--space-md);margin-top:var(--space-lg)}
+.f{grid-column:span 3}
+.f{display:grid;gap:.35rem;align-content:start}
+.f-pre{grid-column:span 1}
+.f-name{grid-column:span 5}
+.f-wide{grid-column:1 / -1}
+.f label{font-size:var(--text-sm);font-weight:600}
+.opt{font-weight:400;color:var(--color-ink-3)}
+.f input,.f select,.f textarea{width:100%;min-height:48px;padding:.6rem .85rem;border:1px solid var(--color-line-2);border-radius:var(--radius-sm);background:var(--color-paper);color:var(--color-ink);font:400 var(--text-md)/1.5 var(--font-body)}
+.f textarea{resize:vertical}
+.f input:hover,.f select:hover,.f textarea:hover{border-color:var(--color-ink-3)}
+.f input:focus-visible,.f select:focus-visible,.f textarea:focus-visible{outline:3px solid var(--color-focus);outline-offset:1px;border-color:var(--color-accent)}
+.trap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.consent{display:flex;align-items:flex-start;gap:.7rem;margin-top:var(--space-md);font-size:var(--text-sm);color:var(--color-ink-2);cursor:pointer}
+.consent input{flex:none;width:22px;height:22px;margin-top:.15rem;accent-color:var(--color-accent)}
+.apply-act{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-md);margin-top:var(--space-lg)}
+.apply-act .btn:disabled{opacity:.6;cursor:progress}
+.msg{font-size:var(--text-sm);color:var(--color-ink-2)}
+.msg.bad{color:var(--color-crimson-ink);font-weight:600}
+.done{margin-top:var(--space-xl);padding:var(--space-xl) var(--space-lg);text-align:center;border:1px solid var(--color-good);border-radius:var(--radius-lg);background:var(--color-good-soft)}
+.done-ic{display:inline-grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--color-good);color:var(--color-paper)}
+.done-ic svg{width:30px;height:30px}
+.done h3{margin-top:var(--space-md);font-size:var(--text-xl)}
+.done p{margin-top:var(--space-xs);color:var(--color-ink-2)}
 
 /* ---------- footer ---------- */
 .foot{padding:var(--space-2xl) 0;border-top:1px solid var(--color-line);background:var(--color-paper)}
@@ -87,6 +114,9 @@ h1,h2,h3{font-family:var(--font-display);font-style:normal;font-weight:600;line-
   .hero-grid{grid-template-columns:minmax(0,1fr)}
   .hero-logo{justify-self:start;width:min(100%,9.5rem);padding:.6rem;order:-1;border-radius:var(--radius-md)}
   .paths,.cards,.steps{grid-template-columns:minmax(0,1fr)}
+  .f-grid{grid-template-columns:minmax(0,1fr)}
+  .f,.f-pre,.f-name,.f-wide{grid-column:auto}
+  .apply-act .btn{width:100%}
 }
 @media (max-width: 420px){
   .wrap{width:min(100% - 2rem, var(--wrap))}
