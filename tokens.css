@@ -1,0 +1,73 @@
+/* Hallmark · tokens for nk-care.online · genre: modern-minimal · theme: custom (vibe: ใสสะอาด น่าเชื่อถือ ไทย) */
+:root{
+  /* paper & ink */
+  --color-paper: oklch(100% 0 0);
+  --color-paper-2: oklch(97.6% 0.006 250);
+  --color-paper-3: oklch(95% 0.01 250);
+  --color-ink: oklch(24% 0.06 258);
+  --color-ink-2: oklch(42% 0.04 255);
+  --color-ink-3: oklch(55% 0.03 255);
+  --color-line: oklch(91% 0.012 255);
+  --color-line-2: oklch(86% 0.018 255);
+
+  /* accent = ตัวอักษร «กบข.นข.» ในโลโก้ (น้ำเงินสด) */
+  --color-accent: oklch(47% 0.22 264);
+  --color-accent-ink: oklch(40% 0.2 264);
+  --color-accent-soft: oklch(95% 0.03 264);
+  --color-focus: oklch(55% 0.22 264);
+
+  /* สามสีของโลโก้ ใช้เฉพาะแถบไล่สีและจุดเน้น */
+  --color-gold: oklch(88% 0.15 90);
+  --color-navy: oklch(30% 0.07 255);
+  --color-crimson: oklch(55% 0.2 22);
+  --color-sky: oklch(80% 0.11 230);
+  --color-mint: oklch(90% 0.09 170);
+
+  --color-night: oklch(24% 0.06 258);
+  --color-night-2: oklch(30% 0.07 258);
+  --color-on-night: oklch(98% 0.005 250);
+  --color-on-night-2: oklch(82% 0.03 255);
+
+  --color-good: oklch(55% 0.13 160);
+  --color-good-soft: oklch(95% 0.05 160);
+
+  /* type */
+  --font-display: "IBM Plex Sans Thai", "Noto Sans Thai", "Leelawadee UI", "Tahoma", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans Thai", "Noto Sans Thai", "Leelawadee UI", "Tahoma", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: clamp(1.75rem, 1.2rem + 2vw, 2.5rem);
+  --text-display-s: clamp(2rem, 1.2rem + 3.2vw, 3.25rem);
+  --text-display: clamp(2.25rem, 1rem + 4.6vw, 4.25rem);
+
+  /* space (4 pt) */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+  --space-2xl: 4rem;
+  --space-3xl: clamp(4rem, 3rem + 5vw, 7.5rem);
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 1px 2px oklch(24% 0.06 258 / 0.06), 0 8px 24px -8px oklch(24% 0.06 258 / 0.14);
+  --shadow-float: 0 2px 6px oklch(24% 0.06 258 / 0.08), 0 30px 60px -20px oklch(24% 0.06 258 / 0.35);
+  --rule-w: 1px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 140ms;
+  --dur-base: 220ms;
+
+  --measure: 62ch;
+  --wrap: 1120px;
+}
