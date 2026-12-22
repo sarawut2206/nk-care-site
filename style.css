@@ -23,7 +23,11 @@ h1,h2,h3{font-family:var(--font-display);font-style:normal;font-weight:600;line-
 
 /* ---------- top bar ---------- */
 .top{border-bottom:1px solid var(--color-line);background:var(--color-paper)}
-.top-in{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.top-in{display:flex;align-items:center;gap:1rem;min-height:68px}
+.top-in .btn{margin-left:auto}
+.nav-l{display:flex;gap:var(--space-lg);margin-left:var(--space-xl)}
+.nav-l a{display:inline-flex;align-items:center;min-height:44px;font-size:var(--text-sm);font-weight:600;color:var(--color-ink-2);text-decoration:none;white-space:nowrap}
+.nav-l a:hover{color:var(--color-accent)}
 .brand{display:inline-flex;align-items:center;gap:.7rem;text-decoration:none;min-width:0}
 .brand img{width:44px;height:auto;flex:none}
 .brand b{font-size:var(--text-lg);font-weight:700;white-space:nowrap}
@@ -74,6 +78,44 @@ h1,h2,h3{font-family:var(--font-display);font-style:normal;font-weight:600;line-
 .steps b{display:block;font-size:var(--text-md)}
 .steps p{margin-top:.15rem;color:var(--color-ink-2);font-size:var(--text-sm)}
 
+/* ---------- เนื้อหาเกี่ยวกับกลุ่ม ---------- */
+.lead{margin-top:var(--space-md);max-width:var(--measure);font-size:var(--text-lg);color:var(--color-ink-2)}
+.card p b{color:var(--color-ink)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-lg);margin-top:var(--space-xl)}
+.stat{display:grid;gap:.15rem;padding:var(--space-lg);background:var(--color-paper);border:1px solid var(--color-line);border-radius:var(--radius-lg)}
+.stat b{font-size:var(--text-display-s);font-weight:700;line-height:1.15;color:var(--color-accent-ink)}
+.stat b i{font-style:normal;font-size:var(--text-md);font-weight:600;color:var(--color-ink-2)}
+.stat span{font-weight:600}
+.stat small{font-size:var(--text-sm);color:var(--color-ink-3)}
+.ticks{display:grid;gap:var(--space-sm);margin-top:var(--space-lg)}
+.ticks li{position:relative;padding-left:1.8rem;color:var(--color-ink-2)}
+.ticks li::before{content:"";position:absolute;left:.2rem;top:.7em;width:.55rem;height:.55rem;border-radius:50%;background:var(--color-accent)}
+.steps-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.steps-4 li{grid-template-columns:minmax(0,1fr);gap:var(--space-sm);align-content:start}
+.rules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-lg);margin-top:var(--space-xl)}
+.rule{padding:var(--space-lg);background:var(--color-paper);border:1px solid var(--color-line);border-radius:var(--radius-lg)}
+.rule h3{font-size:var(--text-xl)}
+.facts{display:grid;gap:.35rem;margin-top:var(--space-sm)}
+.facts li{font-size:var(--text-md);color:var(--color-ink-2)}
+.facts b{font-size:var(--text-lg);color:var(--color-accent-ink)}
+.rule details{margin-top:var(--space-md);border-top:1px solid var(--color-line);padding-top:var(--space-xs)}
+.rule summary{display:flex;align-items:center;justify-content:space-between;gap:var(--space-sm);min-height:44px;cursor:pointer;list-style:none;font-size:var(--text-sm);font-weight:600;color:var(--color-accent)}
+.rule summary::-webkit-details-marker{display:none}
+.rule summary::after{content:"";flex:none;width:.5rem;height:.5rem;margin-right:.3rem;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform var(--dur-base) var(--ease-out)}
+.rule details[open] summary::after{transform:rotate(-135deg)}
+.det{display:grid;gap:.5rem;padding:var(--space-xs) 0 var(--space-xs)}
+.det li{position:relative;padding-left:1.1rem;font-size:var(--text-sm);color:var(--color-ink-2)}
+.det li::before{content:"";position:absolute;left:0;top:.7em;width:.4rem;height:.4rem;border-radius:50%;background:var(--color-line-2)}
+.trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-lg);margin-top:var(--space-xl)}
+.trust li{display:grid;gap:.3rem;align-content:start;padding:var(--space-lg);border:1px solid var(--color-line);border-radius:var(--radius-lg);background:var(--color-paper)}
+.trust b{font-size:var(--text-md)}
+.trust span{font-size:var(--text-sm);color:var(--color-ink-2)}
+.docs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-md);margin-top:var(--space-xl)}
+.docs li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:var(--space-md);align-items:center;padding:var(--space-md);background:var(--color-paper);border:1px solid var(--color-line);border-radius:var(--radius-md)}
+.docs .ic{width:44px;height:44px}
+.docs b{display:block;font-size:var(--text-md)}
+.docs p{margin:0;font-size:var(--text-sm);color:var(--color-ink-2)}
+
 /* ---------- ฟอร์มลงทะเบียนสนใจสมัคร ---------- */
 .apply{margin-top:var(--space-xl);padding:var(--space-lg);border:1px solid var(--color-line-2);border-radius:var(--radius-lg);background:var(--color-paper);box-shadow:var(--shadow-card)}
 .apply h3{font-size:var(--text-xl)}
@@ -113,7 +155,11 @@ h1,h2,h3{font-family:var(--font-display);font-style:normal;font-weight:600;line-
 @media (max-width: 860px){
   .hero-grid{grid-template-columns:minmax(0,1fr)}
   .hero-logo{justify-self:start;width:min(100%,9.5rem);padding:.6rem;order:-1;border-radius:var(--radius-md)}
-  .paths,.cards,.steps{grid-template-columns:minmax(0,1fr)}
+  .paths,.cards,.steps,.steps-4,.rules,.trust,.docs{grid-template-columns:minmax(0,1fr)}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-md)}
+  .stat{padding:var(--space-md)}
+  .stat b{font-size:var(--text-xl)}
+  .nav-l{display:none}
   .f-grid{grid-template-columns:minmax(0,1fr)}
   .f,.f-pre,.f-name,.f-wide{grid-column:auto}
   .apply-act .btn{width:100%}
