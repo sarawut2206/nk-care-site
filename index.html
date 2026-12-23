@@ -393,7 +393,7 @@
 var PORTAL_URL = "https://script.google.com/a/macros/nk.ac.th/s/AKfycbznwpyTNOCbL1srUObf_8_HMHNYxSpKpF0ZvUQ6ShmhvGda-GeD-ithjJHFshcdX9hB2A/exec?portal=1";
 var APPLY_URL = PORTAL_URL.split("?")[0];
 (function(){
-  document.querySelectorAll("[data-portal]").forEach(function(a){ a.href = PORTAL_URL; a.target = "_blank"; a.rel = "noopener"; });
+  document.querySelectorAll("[data-portal]").forEach(function(a){ a.href = "portal/"; });
   var y = new Date().getFullYear() + 543, el = document.getElementById("yr"); if(el) el.textContent = y;
 
   var form = document.getElementById("apply"), msg = document.getElementById("f_msg"), go = document.getElementById("f_go"), busy = false;
