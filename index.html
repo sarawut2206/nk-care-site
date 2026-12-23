@@ -172,29 +172,45 @@
 <section class="sec alt" id="flow" aria-labelledby="flow-h">
   <div class="wrap">
     <h2 id="flow-h">กระบวนการดำเนินงานของกลุ่ม</h2>
-    <p class="lead">เงินของสมาชิกหมุนเวียนอยู่ในกลุ่ม ให้สมาชิกกู้ยืมอย่างมีหลักเกณฑ์ และคืนผลตอบแทนสู่สมาชิกทุกปี</p>
-    <p class="loop" aria-label="สรุปกระบวนการ: ออมหุ้น กู้ ผ่อนคืน ปันผล แล้ววนกลับสู่สมาชิก"><span>ออมหุ้น</span><i aria-hidden="true">→</i><span>กู้</span><i aria-hidden="true">→</i><span>ผ่อนคืน</span><i aria-hidden="true">→</i><span>ปันผล</span><i aria-hidden="true">↻</i></p>
-    <ol class="flow">
-      <li class="fl"><span class="fl-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg></span><div class="fl-tx"><span class="fl-n">ขั้นที่ 1</span><b>สะสมทุนเรือนหุ้น</b><p>สมาชิกออมรายเดือนเป็นเงินทุนของกลุ่ม ฝากเพิ่มได้ตามกำลัง</p><small class="fl-who">สมาชิก · ทุกเดือน</small></div></li>
-      <li class="fl"><span class="fl-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h5M10 16h5"/></svg></span><div class="fl-tx"><span class="fl-n">ขั้นที่ 2</span><b>ยื่นคำขอกู้</b><p>ส่งผ่านมือถือ พร้อมผู้ค้ำประกันที่เป็นสมาชิก</p><small class="fl-who">สมาชิกผู้ขอกู้</small></div></li>
-      <li class="fl"><span class="fl-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.500-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span><div class="fl-tx"><span class="fl-n">ขั้นที่ 3</span><b>คณะกรรมการพิจารณา</b><p>ดูความจำเป็น ความสามารถชำระ และสภาพคล่อง กันเงินไว้คืนทุนสมาชิก</p><small class="fl-who">คณะกรรมการ</small></div></li>
-      <li class="fl"><span class="fl-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/><path d="M9 15l2 2 4-4"/></svg></span><div class="fl-tx"><span class="fl-n">ขั้นที่ 4</span><b>ทำสัญญาและผ่อนชำระ</b><p>ผู้กู้และผู้ค้ำลงนามสัญญา ผ่อนภายในวันที่ 5 ทุกเดือน ได้ใบเสร็จทุกครั้ง</p><small class="fl-who">ผู้กู้ · ทุกวันที่ 5</small></div></li>
-      <li class="fl"><span class="fl-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.400-5.700"/><path d="M20 4v4h-4"/><path d="M9.500 14.500l5-5"/><circle cx="9.500" cy="9.500" r=".8"/><circle cx="14.500" cy="14.500" r=".8"/></svg></span><div class="fl-tx"><span class="fl-n">ขั้นที่ 5</span><b>ปันผลและเฉลี่ยคืน</b><p>ปลายปีนำผลกำไรแบ่งคืนสมาชิก ตามมติที่ประชุมใหญ่</p><small class="fl-who">ที่ประชุมใหญ่ · ปีละครั้ง</small></div></li>
-    </ol>
-    <p class="fl-back"><span aria-hidden="true">↻</span><span>ผลกำไรกลับสู่สมาชิก — ปันผลหุ้นและเฉลี่ยคืนดอกเบี้ย อัตราทุกปีกำหนดโดยที่ประชุมใหญ่ กลุ่มไม่รับประกันผลตอบแทน</span></p>
-    <div class="prods" id="loan-products" role="group" aria-label="ผลิตภัณฑ์สินเชื่อ 2 ประเภท">
-      <article class="prod">
-        <p class="prod-k">ผลิตภัณฑ์สินเชื่อ 1</p>
-        <h3>สินเชื่อสามัญ</h3>
-        <p>สำหรับความจำเป็นทั่วไปของสมาชิก วงเงินตามความสามารถชำระ</p>
-        <ul class="facts"><li>ผู้ค้ำประกัน <b>2</b> คน</li><li>ผ่อนได้ถึง <b>72</b> งวด</li><li><b>1%</b> ต่อเดือน ลดต้นลดดอก</li></ul>
-      </article>
-      <article class="prod">
-        <p class="prod-k">ผลิตภัณฑ์สินเชื่อ 2</p>
-        <h3>สินเชื่อดูแลกัน</h3>
-        <p>ช่วยเหลือสมาชิกยามฉุกเฉิน ขั้นตอนกระชับกว่า</p>
-        <ul class="facts"><li>ผู้ค้ำประกัน <b>1</b> คน</li><li>ผ่อนได้ถึง <b>36</b> งวด</li><li><b>1%</b> ต่อเดือน ลดต้นลดดอก</li></ul>
-      </article>
+    <p class="lead">เลือกดูตามความต้องการของคุณ — ขอกู้สินเชื่อ หรือฝากสะสมหุ้นอย่างเดียว</p>
+    <div class="pick" role="group" aria-label="เลือกเส้นทาง">
+      <button type="button" class="pick-b" data-path="loan" aria-pressed="true">ต้องการกู้สินเชื่อ</button>
+      <button type="button" class="pick-b" data-path="save" aria-pressed="false">ฝากหุ้นสะสมอย่างเดียว</button>
+    </div>
+    <div class="route" id="route-loan" data-path-panel="loan">
+      <p class="route-h"><b>เส้นทางผู้ขอกู้</b> · 5 ขั้นตอน ตั้งแต่ยื่นคำขอจนถึงรับใบเสร็จ</p>
+      <ol class="flow">
+        <li class="fl"><img class="fl-img" src="assets/fl-apply.webp" alt="" width="360" height="360" loading="lazy"><div class="fl-tx"><span class="fl-n">ขั้นที่ 1</span><b>ยื่นคำขอกู้</b><p>ส่งคำขอผ่านมือถือ พร้อมผู้ค้ำประกันที่เป็นสมาชิก</p><small class="fl-who">สมาชิกผู้ขอกู้</small></div></li>
+        <li class="fl"><img class="fl-img" src="assets/fl-review.webp" alt="" width="360" height="360" loading="lazy"><div class="fl-tx"><span class="fl-n">ขั้นที่ 2</span><b>คณะกรรมการพิจารณา</b><p>ดูความจำเป็น ความสามารถในการชำระ และสภาพคล่องของกลุ่ม</p><small class="fl-who">คณะกรรมการ</small></div></li>
+        <li class="fl"><img class="fl-img" src="assets/fl-sign.webp" alt="" width="360" height="360" loading="lazy"><div class="fl-tx"><span class="fl-n">ขั้นที่ 3</span><b>ทำสัญญา</b><p>ผู้กู้และผู้ค้ำประกันลงนามสัญญา แล้วรับเงินกู้</p><small class="fl-who">ผู้กู้ · ผู้ค้ำประกัน</small></div></li>
+        <li class="fl"><img class="fl-img" src="assets/fs-day5.webp" alt="" width="360" height="360" loading="lazy"><div class="fl-tx"><span class="fl-n">ขั้นที่ 4</span><b>ผ่อนชำระภายในวันที่ 5</b><p>ชำระทุกเดือนแบบลดต้นลดดอก ไม่เกินวันที่ 5 ของเดือน</p><small class="fl-who">ผู้กู้ · ทุกเดือน</small></div></li>
+        <li class="fl"><img class="fl-img" src="assets/fl-receipt.webp" alt="" width="360" height="360" loading="lazy"><div class="fl-tx"><span class="fl-n">ขั้นที่ 5</span><b>รับใบเสร็จยืนยันยอด</b><p>ได้รับใบเสร็จทุกเดือน ทั้งผู้กู้และผู้ค้ำประกัน ตรวจสอบย้อนหลังได้</p><small class="fl-who">ผู้กู้ · ผู้ค้ำประกัน</small></div></li>
+      </ol>
+      <p class="fl-back"><span aria-hidden="true">↻</span><span>ปลายปีผู้กู้ได้รับเฉลี่ยคืนดอกเบี้ยตามมติที่ประชุมใหญ่ และทุนเรือนหุ้นที่สะสมได้รับปันผลเช่นเดียวกับสมาชิกทุกคน</span></p>
+      <div class="prods" id="loan-products" role="group" aria-label="ผลิตภัณฑ์สินเชื่อ 2 ประเภท">
+        <article class="prod">
+          <p class="prod-k">ผลิตภัณฑ์สินเชื่อ 1</p>
+          <h3>สินเชื่อสามัญ</h3>
+          <p>สำหรับความจำเป็นทั่วไปของสมาชิก วงเงินตามความสามารถชำระ</p>
+          <ul class="facts"><li>ผู้ค้ำประกัน <b>2</b> คน</li><li>ผ่อนได้ถึง <b>72</b> งวด</li><li><b>1%</b> ต่อเดือน ลดต้นลดดอก</li></ul>
+        </article>
+        <article class="prod">
+          <p class="prod-k">ผลิตภัณฑ์สินเชื่อ 2</p>
+          <h3>สินเชื่อดูแลกัน</h3>
+          <p>ช่วยเหลือสมาชิกยามฉุกเฉิน ขั้นตอนกระชับกว่า</p>
+          <ul class="facts"><li>ผู้ค้ำประกัน <b>1</b> คน</li><li>ผ่อนได้ถึง <b>36</b> งวด</li><li><b>1%</b> ต่อเดือน ลดต้นลดดอก</li></ul>
+        </article>
+      </div>
+    </div>
+    <div class="route" id="route-save" data-path-panel="save">
+      <p class="route-h"><b>เส้นทางผู้ฝากหุ้น</b> · 4 ขั้นตอน ฝากอย่างเดียว ไม่ต้องกู้</p>
+      <ol class="flow f4">
+        <li class="fl"><img class="fl-img" src="assets/fs-deposit.webp" alt="" width="360" height="360" loading="lazy"><div class="fl-tx"><span class="fl-n">ขั้นที่ 1</span><b>ฝากสะสมเป็นหุ้น</b><p>สมาชิกสะสมทุนเรือนหุ้นตามกำลัง ไม่มีภาระหนี้ ไม่ต้องมีผู้ค้ำ</p><small class="fl-who">สมาชิกผู้ฝาก</small></div></li>
+        <li class="fl"><img class="fl-img" src="assets/fs-day5.webp" alt="" width="360" height="360" loading="lazy"><div class="fl-tx"><span class="fl-n">ขั้นที่ 2</span><b>ฝากภายในวันที่ 5</b><p>สิ้นเดือนแล้วนำเงินมาฝากไม่เกินวันที่ 5 ของเดือนถัดไป เงินเข้าเป็นทุนเรือนหุ้นของคุณ</p><small class="fl-who">สมาชิกผู้ฝาก · ทุกเดือน</small></div></li>
+        <li class="fl"><img class="fl-img" src="assets/fs-receipt.webp" alt="" width="360" height="360" loading="lazy"><div class="fl-tx"><span class="fl-n">ขั้นที่ 3</span><b>รับใบเสร็จยืนยันยอด</b><p>ได้รับใบเสร็จยืนยันยอดฝากทุกเดือน ดูผ่านมือถือได้</p><small class="fl-who">สมาชิกผู้ฝาก</small></div></li>
+        <li class="fl"><img class="fl-img" src="assets/fs-dividend.webp" alt="" width="360" height="360" loading="lazy"><div class="fl-tx"><span class="fl-n">ขั้นที่ 4</span><b>สิ้นปีรับปันผล</b><p>ปลายปีแบ่งผลกำไรคืนเป็นปันผลหุ้น อัตราตามมติที่ประชุมใหญ่</p><small class="fl-who">ที่ประชุมใหญ่ · ปีละครั้ง</small></div></li>
+      </ol>
+      <p class="fl-back"><span aria-hidden="true">↻</span><span>ผลตอบแทนเป็นไปตามผลการดำเนินงานของแต่ละปี กลุ่มไม่รับประกันผลตอบแทน</span></p>
     </div>
   </div>
 </section>
@@ -434,6 +450,16 @@
 </footer>
 
 <script>
+(function(){
+  var bs=document.querySelectorAll(".pick-b"), ps=document.querySelectorAll("[data-path-panel]");
+  if(!bs.length) return;
+  document.documentElement.classList.add("js");
+  function show(k){ bs.forEach(function(b){ b.setAttribute("aria-pressed", b.dataset.path===k ? "true":"false"); }); ps.forEach(function(p){ p.hidden = p.dataset.pathPanel!==k; }); }
+  bs.forEach(function(b){ b.addEventListener("click", function(){ show(b.dataset.path); }); });
+  document.querySelectorAll('a[href="#loan-products"]').forEach(function(a){ a.addEventListener("click", function(){ show("loan"); }); });
+  show("loan");
+})();
+
 /* ลิงก์ไปยังระบบจริง — ฟอร์มลงทะเบียนส่งไปที่ลิงก์เดียวกับระบบสมาชิก (ไม่มีข้อมูลสมาชิกในหน้านี้) */
 var PORTAL_URL = "https://script.google.com/a/macros/nk.ac.th/s/AKfycbznwpyTNOCbL1srUObf_8_HMHNYxSpKpF0ZvUQ6ShmhvGda-GeD-ithjJHFshcdX9hB2A/exec?portal=1";
 var APPLY_URL = PORTAL_URL.split("?")[0];
