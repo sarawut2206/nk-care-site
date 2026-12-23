@@ -1,0 +1,17 @@
+{
+  "name": "กบข.นข. ระบบสมาชิก",
+  "short_name": "กบข.นข.",
+  "description": "ดูทุนเรือนหุ้น หนี้ ใบเสร็จรายเดือน และข่าวสารของสมาชิก กบข.นข.",
+  "lang": "th",
+  "start_url": "/portal/?src=app",
+  "scope": "/portal/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B2C6B",
+  "theme_color": "#0B2C6B",
+  "icons": [
+    {"src": "/portal/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/portal/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/portal/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

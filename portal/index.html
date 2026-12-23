@@ -19,8 +19,11 @@ a{color:#ffd875}
 /* หน้าสมาชิกเขียนและแก้ที่เดียวใน NK-care (GitHub Pages) — หน้านี้ดึงมาแสดงบน nk-care.online เพื่อให้สมาชิกอยู่ในเว็บเดียว */
 fetch("https://sarawut2206.github.io/NK-care/member-portal.html?t=" + Date.now(), {credentials:"omit", referrerPolicy:"no-referrer"})
   .then(function(r){ if(!r.ok) throw 0; return r.text(); })
-  .then(function(t){ if(t.indexOf("v_me") < 0) throw 0; document.open(); document.write(t); document.close(); })
+  .then(function(t){ if(t.indexOf("v_me") < 0) throw 0;
+    t = t.replace(/<head[^>]*>/i, function(h){ return h + '<link rel="manifest" href="/portal/manifest.webmanifest"><link rel="apple-touch-icon" href="/portal/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="กบข.นข.">'; });
+    document.open(); document.write(t); document.close(); })
   .catch(function(){ location.replace(document.getElementById("alt").href); });
+if("serviceWorker" in navigator) navigator.serviceWorker.register("/portal/sw.js", {scope:"/portal/"}).catch(function(){});
 </script>
 </body>
 </html>
