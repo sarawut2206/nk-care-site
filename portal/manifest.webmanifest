@@ -7,7 +7,7 @@
   "scope": "/portal/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#0B2C6B",
+  "background_color": "#FFFFFF",
   "theme_color": "#0B2C6B",
   "icons": [
     {"src": "/portal/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
