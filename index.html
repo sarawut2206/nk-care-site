@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="tokens.css?v=3">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 
@@ -426,6 +426,7 @@
         <p class="msg" id="f_msg" role="status" aria-live="polite"></p>
       </div>
     </form>
+    <p class="apply-alt" id="apply_alt">พร้อมกรอกใบสมัครเต็มรูปแบบเลย หรือมีสมาชิกแนะนำอยู่แล้ว? <a href="#" id="apply_full" rel="noopener">เปิดแบบฟอร์มสมัครสมาชิกใหม่ →</a></p>
     <div class="done" id="apply_done" hidden>
       <span class="done-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
       <h3>ส่งข้อมูลเรียบร้อยแล้ว</h3>
@@ -450,8 +451,10 @@
 /* ลิงก์ไปยังระบบจริง — ฟอร์มลงทะเบียนส่งไปที่ลิงก์เดียวกับระบบสมาชิก (ไม่มีข้อมูลสมาชิกในหน้านี้) */
 var PORTAL_URL = "https://script.google.com/a/macros/nk.ac.th/s/AKfycbznwpyTNOCbL1srUObf_8_HMHNYxSpKpF0ZvUQ6ShmhvGda-GeD-ithjJHFshcdX9hB2A/exec?portal=1";
 var APPLY_URL = PORTAL_URL.split("?")[0];
+var FULL_FORM_URL = APPLY_URL + "?form=1&new=1";
 (function(){
   document.querySelectorAll("[data-portal]").forEach(function(a){ a.href = "portal/"; });
+  var fl = document.getElementById("apply_full"); if(fl) fl.href = FULL_FORM_URL;
   var y = new Date().getFullYear() + 543, el = document.getElementById("yr"); if(el) el.textContent = y;
 
   var form = document.getElementById("apply"), msg = document.getElementById("f_msg"), go = document.getElementById("f_go"), busy = false;
